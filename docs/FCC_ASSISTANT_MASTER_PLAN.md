@@ -318,3 +318,8 @@ At **every meaningful implementation milestone**:
 - Added `backend/tests/test_engineering_api.py` HTTP tests for empty/draft? Covered empty registry refusal, missing/blank/whitespace inputs, invalid registry, synthetic approved evidence, uncited answer rejection, sanitized LLM error. Tests use fake model outputs and synthetic evidence; do not establish engineering accuracy.
 - **Verification:** changes committed to GitHub branch `agent/workspace-v2`; user has NOT YET pulled and rerun new local suite. The **326/326** baseline applies to the *previous* repository revision, not the newly implemented endpoint.
 - **Remaining:** rerun pytest locally, smoke-test API; curated engineer-approved evidence; harden citation-to-claim factuality and prompt-injection defenses, remove possible model `reasoning_content` fallback, and GUI integration only after review. Citation-screen pass is not factual verification.
+
+### 2026-11-27 — Engineering API regression gate passed on user Mac
+- User reported `334 passed, 10 warnings in 1.49s` after pulling the Engineering API changes. Eight additional HTTP contract tests passed within the full backend suite.
+- Live HTTP smoke test remains pending; no approved technical evidence has been established and no live model factuality validation is implied by these tests.
+- Next gate: verify the actual loopback endpoint returns HTTP 200, `insufficient_evidence`, empty sources and `model_invoked=false` with the empty approved registry; verify blank input returns HTTP 422.
