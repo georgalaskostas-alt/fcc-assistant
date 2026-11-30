@@ -329,3 +329,8 @@ At **every meaningful implementation milestone**:
 - Engineering endpoint returned HTTP 200, `insufficient_evidence`, empty sources, `model_invoked=false`, `read_only=true`, and `engineer_review_required=true` for regenerator question. Whitespace-only question returned HTTP 422.
 - Prior connection failure (curl 7 / HTTP 000) was resolved by starting the backend; root cause of original script startup issue not established.
 - This verifies the live empty-evidence refusal and input validation path only. Approved-source live generation, semantic factuality, provenance review and GUI integration remain pending. Next: curated engineering knowledge library with draft/review separation and source traceability.
+
+### 2026-11-30 — Literature seed v1: Reactor–Regenerator
+- Commit `68f157b` seeds seven general, non-plant-specific draft records FCC-RR-001 through FCC-RR-007 in `backend/knowledge/engineering_evidence.json` with DOI and Introduction/Highlights locators; sources are Selalame et al. (2022), DOI 10.3390/en15010308 and 10.3390/en15010388; Cordero-Lanzac & Bilbao (2025), DOI 10.1016/j.cej.2025.162856. Oloruntoba et al. (2022), DOI 10.3390/en15062061 is a candidate for later expansion.
+- Draft paraphrases based on accessible source passages, not independently reviewed or full-text systematic review. Zero approved records; reviewer fields remain empty. Existing grounding must continue to refuse all topics without model generation.
+- Next: verify all backend tests and live refusal after pulling; then independent engineer review against source full text, explicit approval workflow and claim-level evaluation. No GUI or runtime code changed in this seed.
