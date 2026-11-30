@@ -1,1 +1,89 @@
-{"schema_version": 1, "entries": []}
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "id": "FCC-RR-001",
+      "topic": "riser",
+      "statement": "Contact with hot circulating catalyst vaporizes gas oil and catalytically converts it into lower molecular weight compounds.",
+      "status": "draft",
+      "source_title": "Selalame et al. (2022). A Review of Modelling of the FCC Unit–Part I: The Riser. Energies 15, 308.",
+      "source_locator": "https://doi.org/10.3390/en15010308 — Section 1, Introduction",
+      "reviewed_by": "",
+      "reviewed_at": "",
+      "plant_specific": false,
+      "review_note": "Literature-derived paraphrase; independent engineering review required before approval."
+    },
+    {
+      "id": "FCC-RR-002",
+      "topic": "catalyst_deactivation",
+      "statement": "Coke deposits reduce catalyst activity by restricting access of hydrocarbons to active sites.",
+      "status": "draft",
+      "source_title": "Selalame et al. (2022). A Review of Modelling of the FCC Unit–Part I: The Riser. Energies 15, 308.",
+      "source_locator": "https://doi.org/10.3390/en15010308 — Section 1, Introduction",
+      "reviewed_by": "",
+      "reviewed_at": "",
+      "plant_specific": false,
+      "review_note": "Literature-derived paraphrase; independent engineering review required before approval."
+    },
+    {
+      "id": "FCC-RR-003",
+      "topic": "regenerator",
+      "statement": "Combustion removes deposited coke and recovers catalyst activity associated with reversible coking.",
+      "status": "draft",
+      "source_title": "Selalame et al. (2022). A Review of Modelling of the FCC Unit—Part II: The Regenerator. Energies 15, 388.",
+      "source_locator": "https://doi.org/10.3390/en15010388 — Section 1, Introduction",
+      "reviewed_by": "",
+      "reviewed_at": "",
+      "plant_specific": false,
+      "review_note": "Literature-derived paraphrase; independent engineering review required before approval."
+    },
+    {
+      "id": "FCC-RR-004",
+      "topic": "regenerator",
+      "statement": "Exothermic coke combustion supplies energy for the endothermic cracking process through the circulating catalyst.",
+      "status": "draft",
+      "source_title": "Selalame et al. (2022). A Review of Modelling of the FCC Unit—Part II: The Regenerator. Energies 15, 388.",
+      "source_locator": "https://doi.org/10.3390/en15010388 — Section 1, Introduction",
+      "reviewed_by": "",
+      "reviewed_at": "",
+      "plant_specific": false,
+      "review_note": "Literature-derived paraphrase; independent engineering review required before approval."
+    },
+    {
+      "id": "FCC-RR-005",
+      "topic": "riser",
+      "statement": "The FCC riser operates in the fast-fluidization regime as a circulating fluidized bed.",
+      "status": "draft",
+      "source_title": "Selalame et al. (2022). A Review of Modelling of the FCC Unit–Part I: The Riser. Energies 15, 308.",
+      "source_locator": "https://doi.org/10.3390/en15010308 — Section 1, Introduction",
+      "reviewed_by": "",
+      "reviewed_at": "",
+      "plant_specific": false,
+      "review_note": "Literature-derived paraphrase; independent engineering review required before approval."
+    },
+    {
+      "id": "FCC-RR-006",
+      "topic": "regenerator",
+      "statement": "Regenerator gas-solid hydrodynamics involve coupled mass, momentum and energy transport in bubbling or turbulent fluidization.",
+      "status": "draft",
+      "source_title": "Selalame et al. (2022). A Review of Modelling of the FCC Unit—Part II: The Regenerator. Energies 15, 388.",
+      "source_locator": "https://doi.org/10.3390/en15010388 — Section 1, Introduction",
+      "reviewed_by": "",
+      "reviewed_at": "",
+      "plant_specific": false,
+      "review_note": "Literature-derived paraphrase; independent engineering review required before approval."
+    },
+    {
+      "id": "FCC-RR-007",
+      "topic": "catalyst_deactivation",
+      "statement": "Coke deposition is a principal mechanism of rapid FCC catalyst deactivation.",
+      "status": "draft",
+      "source_title": "Cordero-Lanzac and Bilbao (2025). Deactivation kinetic models for the fluid catalytic cracking (FCC). A review. Chemical Engineering Journal 514, 162856.",
+      "source_locator": "https://doi.org/10.1016/j.cej.2025.162856 — Highlights",
+      "reviewed_by": "",
+      "reviewed_at": "",
+      "plant_specific": false,
+      "review_note": "Literature-derived paraphrase; independent engineering review required before approval."
+    }
+  ]
+}
