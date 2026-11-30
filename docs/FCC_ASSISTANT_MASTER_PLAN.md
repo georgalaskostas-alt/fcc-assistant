@@ -323,3 +323,9 @@ At **every meaningful implementation milestone**:
 - User reported `334 passed, 10 warnings in 1.49s` after pulling the Engineering API changes. Eight additional HTTP contract tests passed within the full backend suite.
 - Live HTTP smoke test remains pending; no approved technical evidence has been established and no live model factuality validation is implied by these tests.
 - Next gate: verify the actual loopback endpoint returns HTTP 200, `insufficient_evidence`, empty sources and `model_invoked=false` with the empty approved registry; verify blank input returns HTTP 422.
+
+### 2026-11-30 — Live Engineering API smoke test passed on user Mac
+- User reported successful loopback HTTP calls on port 8000 after direct Uvicorn startup. Health returned `status=ok`, `mode=local`.
+- Engineering endpoint returned HTTP 200, `insufficient_evidence`, empty sources, `model_invoked=false`, `read_only=true`, and `engineer_review_required=true` for regenerator question. Whitespace-only question returned HTTP 422.
+- Prior connection failure (curl 7 / HTTP 000) was resolved by starting the backend; root cause of original script startup issue not established.
+- This verifies the live empty-evidence refusal and input validation path only. Approved-source live generation, semantic factuality, provenance review and GUI integration remain pending. Next: curated engineering knowledge library with draft/review separation and source traceability.
